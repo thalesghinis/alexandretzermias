@@ -6,20 +6,16 @@ const Header = () => {
     return (
         <StyledTeste>
             <StyledHeader>
-            <Link style={{ textDecoration: 'none'}} to="/">
+            <Link style={{ textDecoration: 'none'}} to="/" aria-label="Dr. Alexandre Tzermias, página inicial">
                 <StyledLogo/>
             </Link>
-            <StyledUl>
-                    <Link style={{ textDecoration: 'none'}} to="/">
-                        <StyledLi>Home</StyledLi>
-                    </Link>
-                    <Link style={{ textDecoration: 'none'}} to="/sobre">
-                        <StyledLi>Sobre</StyledLi>
-                    </Link>
-                    <Link style={{ textDecoration: 'none'}}to="/contato">
-                        <StyledLi>Contato</StyledLi>
-                    </Link>
-            </StyledUl>
+            <nav aria-label="Principal">
+                <StyledUl>
+                    <StyledLi><Link to="/">Home</Link></StyledLi>
+                    <StyledLi><Link to="/sobre">Sobre</Link></StyledLi>
+                    <StyledLi><Link to="/contato">Contato</Link></StyledLi>
+                </StyledUl>
+            </nav>
             </StyledHeader>
         </StyledTeste>
     )

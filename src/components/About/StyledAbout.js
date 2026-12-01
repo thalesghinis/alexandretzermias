@@ -1,7 +1,7 @@
 import styled from 'styled-components';
 import Photo from '../../images/landscape.png'
 
-export const StyledTitle = styled.h2`
+export const StyledTitle = styled.h1`
     position: relative;
     margin: 0 auto;
     transform: translate(-200px, -100px);
@@ -9,12 +9,13 @@ export const StyledTitle = styled.h2`
     font-size: 30px;
     font-family: 'Open Sans', sans-serif;
     @media (max-width: 844px) {
-        margin-top: 80px;
-        transform: translate(-16px,-40px);
+        margin: 30px auto;
+        transform: none;
+        color: #002D4C;
     }
 `;
 
-export const StyledImg = styled.img`
+export const StyledImg = styled.div`
     background-image: url(${Photo});
     background-position: center;
     background-size: 100%;
@@ -28,7 +29,7 @@ export const StyledImg = styled.img`
 `;
 
 export const StyledAbout = styled.div`
-    color: #40838C;
+    color: #002D4C;
     font-family: 'Open Sans', sans-serif;
     margin: 0 auto;
     padding: 0 100px;
@@ -36,9 +37,8 @@ export const StyledAbout = styled.div`
     flex-direction: column;
     width: 100%;
     a {
-        color: #40838C;
-        opacity: 0.4;
-        text-decoration: none;
+        color: #3A75A5;
+        text-decoration: underline;
     }
     h2 {
         margin-bottom: 0px;
@@ -48,6 +48,11 @@ export const StyledAbout = styled.div`
     }
     &:last-child {
         margin-bottom: 50px;
+    }
+    @media (max-width: 844px) {
+        padding: 0 24px;
+        box-sizing: border-box;
+        overflow-wrap: anywhere;
     }
 `;
 
