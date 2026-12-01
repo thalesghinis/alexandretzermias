@@ -11,9 +11,13 @@ import {
   StyledPhoto2,
   StyledWhoAmITwo,
   StyledWhoAmIThree,
-  StyledGreek
+  StyledGreek,
+  StyledCard,
+  StyledCardLogo,
+  StyledCardText
 } from './StyledHome'
 import Button from '../Button/Button'
+import Logo from '../../images/logo-simples.png'
 import {Link} from 'react-router-dom';
 
 const TEXTS = [
@@ -52,30 +56,30 @@ const Home = () => {
             <StyledGreek>
               ἡ δὲ κρίσις χαλεπή   <span>O julgamento difícil</span>
             </StyledGreek>
-            <StyledGreek><h5>- Hipócrates, primeiro aforismo</h5></StyledGreek>
+            <StyledGreek><cite>- Hipócrates, primeiro aforismo</cite></StyledGreek>
           </StyledBox>
         </StyledHome>
       
         <StyledWhoAmI>
           
-        <StyledPhoto />
+        <StyledPhoto role="img" aria-label="Dr. Alexandre Tzermias sorrindo" />
         
           <StyledContent>
-            <h2>Dr Alexandre Tzermias</h2>
+            <h1>Dr Alexandre Tzermias</h1>
             <span>Atendimento psiquiátrico humanizado e baseado em evidências científicas para tratamento de pessoas (crianças, adolescentes e adultos) com problemas psiquiátricos (transtornos mentais).</span><br />
             <span>
             A minha marca é enxergar a pessoa, e não apenas  o diagnóstico, mas também não evitar dar diagnósticos quando eles são necessários e sabê-los pode auxiliar a escolher tratamentos que funcionem e ajudem a aliviar o sofrimento.</span><br />
             <span>
             É minha missão contribuir com a disseminação do conhecimento atual, acurado e não pejorativo sobre o Transtorno de Personalidade Borderline e com o desenvolvimento de tratamentos efetivos, baseados em evidência e compassivos como a Terapia Comportamental Dialética (DBT) para esse transtorno, que é um dos mais estigmatizados na saúde mental.</span><br />
               <Link to="/sobre">
-                <Button customWidth={'400px'}>Conheça minha formação</Button>
+                <Button as="span">Conheça minha formação</Button>
               </Link>
           </StyledContent>
         </StyledWhoAmI>
        
         <StyledSubject>
           <StyledContent>
-            <h1>Atuação</h1>
+            <h2>Atuação</h2>
               <span className='sectionUp'>
               • Avaliação e tratamento psiquiátrico de crianças e adolescentes 
                 (transtornos do neurodesenvolvimento, atraso do desenvolvimento e 
@@ -108,19 +112,21 @@ const Home = () => {
 
         <StyledWhoAmITwo>
             <StyledContent>
-              <h2>Contato</h2>
-              <span></span>      
-              <br />
+              <StyledCard>
+                <StyledCardLogo src={Logo} alt="" />
+                <StyledCardText>
+                  <strong>Dr. Alexandre<br />Tzermias</strong>
+                  <em>Psiquiatra</em>
+                  <small>Psicoterapeuta em DBT</small>
+                </StyledCardText>
+              </StyledCard>
               <StyledWhats>
-                <span>
-                    Veja as formas de entrar em contato 
-                    <Link style={{ textDecoration: 'none'}}to="/contato">
-                        aqui!
-                    </Link>
-                </span>
+                <Link to="/contato">
+                  <Button as="span">Entrar em contato</Button>
+                </Link>
               </StyledWhats>
             </StyledContent>
-          <StyledPhoto2 />
+          <StyledPhoto2 role="img" aria-label="Dr. Alexandre Tzermias sentado em uma poltrona" />
         </StyledWhoAmITwo>
      </>
     )

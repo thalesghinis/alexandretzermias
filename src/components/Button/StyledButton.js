@@ -1,8 +1,12 @@
 import styled from 'styled-components';
 
 export const StyledButton = styled.button`
-    width:  ${(props) => props.customWidth};
-    background-color: #40838C;
+    display: inline-block;
+    font: 400 13.3333px Arial, sans-serif;
+    text-align: center;
+    max-width: 100%;
+    box-sizing: border-box;
+    background-color: #002D4C;
     border: none;
     padding: 10px 20px;
     color: #FFF;
@@ -10,9 +14,9 @@ export const StyledButton = styled.button`
     border-radius: 20px;
     cursor: pointer;
     :hover {
-        color: #40838C;
+        color: #002D4C;
         transition: all 0.4s ease-in-out;
-        background-color: #9BBFC4;
+        background-color: #A9C4DA;
     }
 
 `;

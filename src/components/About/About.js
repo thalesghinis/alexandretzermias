@@ -9,7 +9,7 @@ import {
 const About = () => {
     return (
         <>
-        <StyledImg alt=""/>
+        <StyledImg />
         <StyledTitle>
             Alexandre Tzermias
         </StyledTitle>
@@ -44,7 +44,7 @@ const About = () => {
                 • DBT-A com Jill Rathus (2 workshops de 2 dias) <br />
                 • Family Connections (com Luciana Payne através do Family Connections Brasil e com Alan Fruzzetti);  <br />
                 • Skills for DBT Team Leaders to Promote Team Adherence, com Michaela Swales e Christine Dunkley, Behavioral Tech / British Isles DBT. <br />
-                • Supervisão em DBT com profissionais referência da área (Vinicius Dornelles e Pablo Gagliesi).
+                • Supervisão em DBT com profissionais referência da área (Vinicius Dornelles e Pablo Gagliesi). <br />
                 • DBT-PTSD com Martin Bohus (através da DBT Iberoamerica)
             </p>
         </StyledAbout>

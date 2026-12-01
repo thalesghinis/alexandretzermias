@@ -5,17 +5,18 @@ import Ornament from '../../images/ornament.png'
 
 export const StyledHome = styled.div`
 width: 100%;
-background-image: url(${Capa});
-opacity: 0.7;
+background-image: linear-gradient(rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.3)), url(${Capa});
 background-position: center;
 background-repeat: no-repeat;
-background-size: 100%;
-height: 100vh;
+background-size: cover;
+min-height: 100vh;
+overflow: hidden;
 hr {
     width: 300px;
     height: 2px;
-    background-color: #40838C;
+    background-color: #002D4C;
     border: none;
+    max-width: 100%;
 }
 `;
 
@@ -27,9 +28,19 @@ background-position: right;
 background-repeat: no-repeat;
 background-color: #fff;
 width: 500px;
-height: 700px;
+height: 735px;
 margin: 50px auto;
 border-radius: 50px;
+@media (max-width: 844px) {
+    width: calc(100% - 32px);
+    max-width: 500px;
+    height: auto;
+    min-height: 700px;
+    margin: 24px auto;
+    padding: 10px 16px 30px;
+    box-sizing: border-box;
+    border-radius: 30px;
+}
 `;
 
 export const StyledContent = styled.div`
@@ -39,6 +50,10 @@ display: flex;
 flex-direction: column;
 align-items: center;
 gap: 20px;
+h1 {
+    font-size: 1.5em;
+    margin: 0.83em 0;
+}
 span {
     text-align: center;
 }
@@ -61,7 +76,7 @@ font-weight: bold;
 color: #000;
 `;
 
-export const StyledSpanLink = styled.a`
+export const StyledSpanLink = styled.span`
 text-decoration: none;
 display: flex;
 flex-direction: row;
@@ -73,6 +88,7 @@ color: #000;
 
 
 export const StyledLink = styled.a`
+text-align: center;
 text-decoration: none;
 display: flex;
 flex-direction: column;
@@ -86,19 +102,25 @@ export const StyledTitle = styled.span`
 font-weight: bold;
 `;
 
-export const StyledAddress = styled.span`
-border: 1px solid #40838C;
+export const StyledAddress = styled.div`
+text-align: center;
+border: 1px solid #002D4C;
 border-radius: 20px;
 display: flex;
 flex-direction: column;
 padding: 20px;
 gap: 10px;
 a {
-    color: #40838C;
+    color: #002D4C;
     text-decoration: none;
 }
 @media (max-width: 844px) {
     gap: 15px;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: #fff;
 }
 `;
 
@@ -109,7 +131,8 @@ font-weight: bold;
 }
 `;
 
-export const StyledInsta = styled.div`
+export const StyledInsta = styled.span`
+display: block;
 width: 20px;
 background-image: url(${Insta});
 background-position: center;
